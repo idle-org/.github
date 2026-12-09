@@ -5,6 +5,7 @@
 - `idle.png`: the original Idle organisation logo supplied through the maintainer's Gitea organisation.
 - `canvas-pilot.png`: unchanged `crates/canvas-pilot/assets/app-icon.png` from Canvas Pilot.
 - `deckstride.png`: unchanged `crates/deckstride/assets/app-icon.png` from Deckstride.
+- `stage-info.png`: unchanged `assets/app-icon.png` from Stage Info.
 - `pptx-reporter.png`: unchanged `crates/pptx-reporter/assets/app-icon.png` from PPTX Reporter.
 - `tiny-wb.png`: unchanged existing tiny-wb repository avatar, also added to that project's `docs/images/project-icon.png`.
 - `rust_realease.png`: unchanged Rust release artwork supplied by the maintainer

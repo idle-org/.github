@@ -12,9 +12,9 @@ Project source belongs in the individual repositories. This repository is mainta
 
 ## Presentations and live events
 
-| [Canvas Pilot](https://github.com/idle-org/canvas-pilot) | [Deckstride](https://github.com/idle-org/Deckstride) | [PPTX Reporter](https://github.com/idle-org/pptx-reporter) |
-| :---: | :---: | :---: |
-| <img src="profile/assets/canvas-pilot.png" width="96" height="96" alt="Canvas Pilot icon"> | <img src="profile/assets/deckstride.png" width="96" height="96" alt="Deckstride icon"> | <img src="profile/assets/pptx-reporter.png" width="96" height="96" alt="PPTX Reporter icon"> |
+| [Canvas Pilot](https://github.com/idle-org/canvas-pilot) | [Deckstride](https://github.com/idle-org/Deckstride) | [Stage Info](https://github.com/idle-org/stage-info) | [PPTX Reporter](https://github.com/idle-org/pptx-reporter) |
+| :---: | :---: | :---: | :---: |
+| <img src="profile/assets/canvas-pilot.png" width="96" height="96" alt="Canvas Pilot icon"> | <img src="profile/assets/deckstride.png" width="96" height="96" alt="Deckstride icon"> | <img src="profile/assets/stage-info.png" width="96" height="96" alt="Stage Info icon"> | <img src="profile/assets/pptx-reporter.png" width="96" height="96" alt="PPTX Reporter icon"> |
 
 ## Sound and signal tools
 
@@ -28,7 +28,7 @@ Project source belongs in the individual repositories. This repository is mainta
 | :---: |
 | <img src="profile/assets/rust_realease.png" width="96" height="96" alt="rust_realease icon"> |
 
-All five projects are MIT-licensed open-source software, developed with LLM-generated
+All six projects are MIT-licensed open-source software, developed with LLM-generated
 or LLM-assisted work and human review. They are used in professional settings.
 See each project for its documented workflows and limitations.
 

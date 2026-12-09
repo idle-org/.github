@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-09
+
+- Add Stage Info, now developed on GitHub, to the presentations and live events
+  projects, with its icon, a link to its website and shared support links.
+
 ## 2026-11-21
 
 - Organise the public project list into plain-language categories for presentations

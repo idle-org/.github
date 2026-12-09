@@ -15,6 +15,7 @@ a presentation or show.
 | :---: | :--- | :--- |
 | <img src="https://raw.githubusercontent.com/idle-org/.github/main/profile/assets/canvas-pilot.png" width="64" height="64" alt="Canvas Pilot icon"> | **[Canvas Pilot](https://github.com/idle-org/canvas-pilot)** | Compose screen layouts for presentations and live events. Arrange and crop layers, exchange layouts with drawing tools, and send geometry to supported Analog Way switchers. |
 | <img src="https://raw.githubusercontent.com/idle-org/.github/main/profile/assets/deckstride.png" width="64" height="64" alt="Deckstride icon"> | **[Deckstride](https://github.com/idle-org/Deckstride)** | Present PDFs and picture folders across multiple displays with private notes, previews, timers, and independent presenter and audience views. |
+| <img src="https://raw.githubusercontent.com/idle-org/.github/main/profile/assets/stage-info.png" width="64" height="64" alt="Stage Info icon"> | **[Stage Info](https://github.com/idle-org/stage-info)** | See every show computer's IP address, screen signal and role at a glance, and find the other show computers on the network. [Website](https://idle-org.github.io/stage-info/) |
 | <img src="https://raw.githubusercontent.com/idle-org/.github/main/profile/assets/pptx-reporter.png" width="64" height="64" alt="PPTX Reporter icon"> | **[PPTX Reporter](https://github.com/idle-org/pptx-reporter)** | Find the videos in PowerPoint files, calculate their playing times, and create clear PDF, web, text, or Ontime reports. |
 
 ### Sound and signal tools
@@ -40,7 +41,7 @@ Open a project above for its README, setup instructions, and documentation. Publ
 
 ### Open source, openly developed
 
-All five projects are open source under the MIT license. Their development includes
+All six projects are open source under the MIT license. Their development includes
 LLM-generated or LLM-assisted work, with human review. They are used in professional
 settings; each repository documents its supported workflows and current limitations.
 
