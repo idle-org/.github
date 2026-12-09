@@ -4,6 +4,7 @@
 
 - Add Stage Info, now developed on GitHub, to the presentations and live events
   projects, with its icon, a link to its website and shared support links.
+- Link Deckstride's new website from the organisation profile.
 
 ## 2026-11-21
 
